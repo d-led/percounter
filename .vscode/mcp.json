@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "ontology-percounter": {
+      "type": "stdio",
+      "command": "onto",
+      "args": ["mcp", "--dir", "ontology"]
+    }
+  }
+}

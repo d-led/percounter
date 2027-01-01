@@ -1,0 +1,38 @@
+{
+  "name": "percounter",
+  "classes": {
+    "ClusterObserver": {
+      "description": "Notified about messages sent and received in the cluster"
+    },
+    "CounterImpl": {
+      "description": "A grow-only counter (G-Counter) implementation"
+    },
+    "CounterObserver": {
+      "description": "Notified when the observed value changes"
+    },
+    "Repository": { "description": "A git repository" },
+    "State": { "description": "Serialisable counter state" },
+    "StateSink": { "description": "Receives counter state on change" }
+  },
+  "properties": {
+    "belongs_to": { "description": "Runs inside a cluster", "range": "string" },
+    "depends_on": {
+      "description": "Depends on another repository or module",
+      "range": "string"
+    },
+    "notified_by": {
+      "description": "Who receives change notifications",
+      "range": "string"
+    },
+    "persists_as": {
+      "description": "Named counter persisted in a directory",
+      "range": "string"
+    },
+    "writes_to": {
+      "description": "Persists state to a file",
+      "range": "string"
+    }
+  },
+  "rules": [],
+  "actions": {}
+}

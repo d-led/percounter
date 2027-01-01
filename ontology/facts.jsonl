@@ -1,0 +1,25 @@
+{"s": "percounter", "p": "is_a", "o": "Repository", "at": "2027-01-01", "source": "README"}
+{"s": "percounter", "p": "description", "o": "An amateur-ish persistent distributed G-Counter (grow-only counter) CRDT in Go. Initially created for mermaidlive.", "at": "2027-01-01", "source": "README"}
+{"s": "GCounter", "p": "is_a", "o": "CounterImpl", "at": "2027-01-01", "source": "README"}
+{"s": "GCounter", "p": "description", "o": "Synchronous in-process G-Counter. Increment and Value are direct calls.", "at": "2027-01-01", "source": "README"}
+{"s": "AsyncGCounter", "p": "is_a", "o": "CounterImpl", "at": "2027-01-01", "source": "README"}
+{"s": "AsyncGCounter", "p": "description", "o": "Actor-based (phony) in-process G-Counter, safe for concurrent use.", "at": "2027-01-01", "source": "README"}
+{"s": "PersistentGCounter", "p": "is_a", "o": "CounterImpl", "at": "2027-01-01", "source": "README"}
+{"s": "PersistentGCounter", "p": "description", "o": "Async G-Counter persisted to a JSON file on every change; reloads state on start.", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqSingleGcounter", "p": "is_a", "o": "CounterImpl", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqSingleGcounter", "p": "description", "o": "One persistent counter replicated over ZeroMQ to peers. Uses zmqcluster.", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqMultiGcounter", "p": "is_a", "o": "CounterImpl", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqMultiGcounter", "p": "description", "o": "Many named persistent counters replicated over ZeroMQ. One <name>.gcounter file per counter in a directory.", "at": "2027-01-01", "source": "README"}
+{"s": "GCounterState", "p": "is_a", "o": "State", "at": "2027-01-01", "source": "README"}
+{"s": "NetworkedGCounterState", "p": "is_a", "o": "State", "at": "2027-01-01", "source": "README"}
+{"s": "GCounter", "p": "writes_to", "o": "none (in-memory only)", "at": "2027-01-01", "source": "README"}
+{"s": "PersistentGCounter", "p": "writes_to", "o": "<name>.gcounter JSON file", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqMultiGcounter", "p": "persists_as", "o": "one <name>.gcounter file per named counter in a directory", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqSingleGcounter", "p": "belongs_to", "o": "zmqcluster.Cluster", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqMultiGcounter", "p": "belongs_to", "o": "zmqcluster.Cluster", "at": "2027-01-01", "source": "README"}
+{"s": "PersistentGCounter", "p": "notified_by", "o": "CounterObserver via CountEvent when the value changes", "at": "2027-01-01", "source": "README"}
+{"s": "ZmqMultiGcounter", "p": "notified_by", "o": "CounterObserver and ClusterObserver", "at": "2027-01-01", "source": "README"}
+{"s": "EmergencyPersistence", "p": "description", "o": "Global registry: PersistSync on SIGHUP/SIGINT/SIGTERM/SIGQUIT, then exit.", "at": "2027-01-01", "source": "README"}
+{"s": "percounter", "p": "known_as", "o": "github.com/d-led/percounter", "at": "2027-01-01", "source": "README"}
+{"s": "mermaidlive", "p": "known_as", "o": "github.com/d-led/mermaidlive", "at": "2027-01-01", "source": "README"}
+{"s": "percounter", "p": "depends_on", "o": "zmqcluster", "at": "2027-01-01", "source": "README"}
